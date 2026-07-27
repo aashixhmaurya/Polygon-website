@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Internet's Top 5 Emojis in 3D</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script type="importmap">
+        { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+    </script>
+</head>
+
+<body>
+
+    <header class="header-overlay">
+        <h1>The Internet's Top 5 Emojis</h1>
+        <p>A quick look at the reactions we all spam daily.</p>
+    </header>
+
+    <div id="scene-container"></div>
+
+    <div id="info-card" class="info-card hidden">
+        <button id="close-btn" aria-label="Close">&times;</button>
+        <span id="emoji-rank" class="rank-badge">#1</span>
+
+        <h2 id="emoji-name">Emoji Name</h2>
+        <p id="emoji-desc">Select an emoji to view details.</p>
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
